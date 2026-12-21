@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iframe in HTML</title>
+</head>
+<body>
+    <h1>This is my website</h1>
+    <iframe src="https://www.kodnest.com" height="500"width="500" frameborder="
+    no" scrolling="no" name="iframe1"></iframe>
+    <iframe src="" height="500"width="500" frameborder="
+    yes" scrolling="yes" name="iframe2"></iframe>
+
+    <!--connectivity ifram2 to iframe 1-->
+    <iframe srcdoc='<h1>If you love learning web tech visit the website <a href="https://www.kodnest.com" target="iframe2">click here</a></h1>' 
+        height="500" width="500" frameborder="yes" scrolling="yes" name="iframe3">
+    </iframe>
+
+
+</body>
+</html>
